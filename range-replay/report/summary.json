@@ -1,0 +1,14 @@
+{
+  "samples": 240,
+  "states": {
+    "recovering": 14,
+    "paired": 177,
+    "single": 10,
+    "unknown": 39
+  },
+  "coverage_pct": 77.92,
+  "scored_samples": 187,
+  "mae_mm": 15.97,
+  "radar_scored_samples": 182,
+  "radar_mae_mm": 34.97
+}
